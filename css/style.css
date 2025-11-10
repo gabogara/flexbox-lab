@@ -15,6 +15,18 @@ nav {
   justify-content: space-between;
 }
 
+#destinations {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+#actions {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
 p {
   margin: 0;
 }
