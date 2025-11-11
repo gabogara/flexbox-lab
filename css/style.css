@@ -18,7 +18,7 @@ nav {
 #destinations,
 #actions {
   display: flex;
-  gap: 8px;
+  gap: 24px;
   align-items: center;
 }
 
@@ -63,8 +63,13 @@ input {
 }
 
 main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   background-color: white;
   padding: 32px 72px;
+  align-items: center;
+  gap: 24px;
 }
 
 nav button {
@@ -83,8 +88,18 @@ nav button {
   border-radius: 8px;
 }
 
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .card-footer {
   font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8;
 }
 
 .card-footer * {
@@ -92,8 +107,11 @@ nav button {
 }
 
 #subnav {
+  display: flex;
   padding: 32px 72px 0;
   background-color: white;
+  align-items: center;
+  justify-content: space-between;
 }
 
 #subnav button {
@@ -101,6 +119,13 @@ nav button {
   padding: 10px 16px;
   border: 1px solid black;
   background-color: white;
+}
+
+#trending {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 #trending p {
